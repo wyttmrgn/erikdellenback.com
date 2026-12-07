@@ -15,6 +15,7 @@ contact.html               the contact form (Formspree; see below). No email add
 404.html                   served by GitHub Pages for any missing URL
 css/site.css               all styles; design tokens are the CSS variables at the top
 js/site.js                 the menu panel, photo strip speed, reveal, hero video, contact form and the photo lightbox
+fonts/                     Karla and Newsreader WOFF2, self-hosted (OFL), latin + latin-ext
 images/                    responsive WebP + JPEG renditions from scripts/optimize-images.py
 media/                     hero video files go here (see below); empty until then
 favicon.svg                browser tab icon

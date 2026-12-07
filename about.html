@@ -21,11 +21,52 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&family=Karla:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="fonts/karla-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/site.css">
   <script src="js/site.js" defer onerror="document.documentElement.classList.replace('js','no-js')"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfilePage",
+        "@id": "https://erikdellenback.com/about.html#webpage",
+        "url": "https://erikdellenback.com/about.html",
+        "name": "About Erik Dellenback",
+        "isPartOf": {
+          "@id": "https://erikdellenback.com/#website"
+        },
+        "mainEntity": {
+          "@type": "Person",
+          "@id": "https://erikdellenback.com/#erik",
+          "name": "Erik Dellenback",
+          "url": "https://erikdellenback.com/"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://erikdellenback.com/images/erik-headshot-563.jpg"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://erikdellenback.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "About",
+            "item": "https://erikdellenback.com/about.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
   <!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "89be1111280f42fdba9daabd3749b0bc"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
 <body>

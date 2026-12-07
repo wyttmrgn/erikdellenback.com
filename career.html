@@ -21,11 +21,33 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&family=Karla:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="preload" href="fonts/karla-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/site.css">
   <script src="js/site.js" defer onerror="document.documentElement.classList.replace('js','no-js')"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://erikdellenback.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Career",
+            "item": "https://erikdellenback.com/career.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
   <!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "89be1111280f42fdba9daabd3749b0bc"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
 <body>
@@ -78,7 +100,7 @@
     <h2 class="h2 h2--center">Employers and clients</h2>
     <ol class="orgs">
       <li class="org" id="eleven22">
-        <div class="org__logo"><img src="logos/eleven22.png" alt="The Church of Eleven22" width="200" height="200" loading="lazy" decoding="async"></div>
+        <div class="org__logo"><img src="logos/eleven22.webp" alt="The Church of Eleven22" width="200" height="200" loading="lazy" decoding="async"></div>
         <div>
           <h3 class="org__name">The Church of Eleven22</h3>
           <p class="org__role">Ordained Pastor <span>2025</span>; Pastor of Ministry Partnerships <span>2026 to present</span></p>
@@ -86,7 +108,7 @@
         </div>
       </li>
       <li class="org" id="florida-family-voice">
-        <div class="org__logo"><img src="logos/florida-family-voice.png" alt="Florida Family Voice" width="255" height="200" loading="lazy" decoding="async"></div>
+        <div class="org__logo"><img src="logos/florida-family-voice.webp" alt="Florida Family Voice" width="255" height="200" loading="lazy" decoding="async"></div>
         <div>
           <h3 class="org__name">Florida Family Voice</h3>
           <p class="org__role">Chief Executive Officer and Board Member <span>2025 to present</span></p>
@@ -94,7 +116,7 @@
         </div>
       </li>
       <li class="org" id="governors-office">
-        <div class="org__logo"><img src="logos/gfci-seal.png" alt="Governor’s Faith and Community Initiative, State of Florida" width="199" height="200" loading="lazy" decoding="async"></div>
+        <div class="org__logo"><img src="logos/gfci-seal.webp" alt="Governor’s Faith and Community Initiative, State of Florida" width="199" height="200" loading="lazy" decoding="async"></div>
         <div>
           <h3 class="org__name">State of Florida, Executive Office of the Governor</h3>
           <p class="org__role">Florida’s first Governor’s Liaison for Faith and Community <span>2019 to 2025</span></p>
@@ -110,7 +132,7 @@
         </div>
       </li>
       <li class="org" id="tim-tebow-foundation">
-        <div class="org__logo"><img src="logos/tim-tebow-foundation.png" alt="Tim Tebow Foundation" width="830" height="200" loading="lazy" decoding="async"></div>
+        <div class="org__logo"><img src="logos/tim-tebow-foundation.webp" alt="Tim Tebow Foundation" width="830" height="200" loading="lazy" decoding="async"></div>
         <div>
           <h3 class="org__name">Tim Tebow Foundation</h3>
           <p class="org__role">Founding President and Executive Director <span>2011 to 2017</span></p>
@@ -118,7 +140,7 @@
         </div>
       </li>
       <li class="org" id="flagler-college">
-        <div class="org__logo"><img src="logos/flagler.png" alt="Flagler College" width="239" height="200" loading="lazy" decoding="async"></div>
+        <div class="org__logo"><img src="logos/flagler.webp" alt="Flagler College" width="239" height="200" loading="lazy" decoding="async"></div>
         <div>
           <h3 class="org__name">Flagler College</h3>
           <p class="org__role">Adjunct Professor, Sales in Sports Management <span>2008 to 2011</span></p>
@@ -126,7 +148,7 @@
         </div>
       </li>
       <li class="org" id="gator-bowl">
-        <div class="org__logo"><img src="logos/gator-bowl.png" alt="Gator Bowl" width="145" height="200" loading="lazy" decoding="async"><img src="logos/acc-championship.png" alt="Dr Pepper ACC Championship" width="164" height="200" loading="lazy" decoding="async"></div>
+        <div class="org__logo"><img src="logos/gator-bowl.webp" alt="Gator Bowl" width="145" height="200" loading="lazy" decoding="async"><img src="logos/acc-championship.webp" alt="Dr Pepper ACC Championship" width="164" height="200" loading="lazy" decoding="async"></div>
         <div>
           <h3 class="org__name">Gator Bowl Association</h3>
           <p class="org__role">Intern to Vice President and Chief Marketing Officer <span>1999 to 2011</span></p>
@@ -134,7 +156,7 @@
         </div>
       </li>
       <li class="org" id="university-of-florida">
-        <div class="org__logo"><img src="logos/university-of-florida.png" alt="University of Florida" width="1067" height="200" loading="lazy" decoding="async"></div>
+        <div class="org__logo"><img src="logos/university-of-florida.webp" alt="University of Florida" width="1067" height="200" loading="lazy" decoding="async"></div>
         <div>
           <h3 class="org__name">University of Florida</h3>
           <p class="org__role">University Athletic Association marketing intern <span>Spring 2000</span></p>
@@ -145,7 +167,7 @@
     <h2 class="h2 h2--center">Businesses owned</h2>
     <ol class="orgs">
       <li class="org" id="hat-n-hoodie">
-        <div class="org__logo"><img src="logos/hat-n-hoodie.png" alt="Hat n Hoodie Consulting" width="193" height="200" loading="lazy" decoding="async"></div>
+        <div class="org__logo"><img src="logos/hat-n-hoodie.webp" alt="Hat n Hoodie Consulting" width="193" height="200" loading="lazy" decoding="async"></div>
         <div>
           <h3 class="org__name">Hat n Hoodie Consulting</h3>
           <p class="org__role">Founder <span>2017 to present</span></p>
@@ -153,7 +175,7 @@
         </div>
       </li>
       <li class="org" id="joeys-custard">
-        <div class="org__logo"><img src="logos/joeys-custard.png" alt="Joey’s Custard" width="279" height="200" loading="lazy" decoding="async"></div>
+        <div class="org__logo"><img src="logos/joeys-custard.webp" alt="Joey’s Custard" width="279" height="200" loading="lazy" decoding="async"></div>
         <div>
           <h3 class="org__name">Joey’s Custard</h3>
           <p class="org__role">Independent owner, Sanibel Island <span>2021 to 2022</span></p>
@@ -161,7 +183,7 @@
         </div>
       </li>
       <li class="org" id="auntie-annes">
-        <div class="org__logo"><img src="logos/auntie-annes.png" alt="Auntie Anne’s" width="1235" height="200" loading="lazy" decoding="async"></div>
+        <div class="org__logo"><img src="logos/auntie-annes.webp" alt="Auntie Anne’s" width="1235" height="200" loading="lazy" decoding="async"></div>
         <div>
           <h3 class="org__name">Auntie Anne’s Pretzels</h3>
           <p class="org__role">Owner and franchisee <span>2017 to 2024</span></p>
@@ -169,7 +191,7 @@
         </div>
       </li>
       <li class="org" id="planet-smoothie">
-        <div class="org__logo"><img src="logos/planet-smoothie.png" alt="Planet Smoothie" width="635" height="200" loading="lazy" decoding="async"></div>
+        <div class="org__logo"><img src="logos/planet-smoothie.webp" alt="Planet Smoothie" width="635" height="200" loading="lazy" decoding="async"></div>
         <div>
           <h3 class="org__name">Planet Smoothie</h3>
           <p class="org__role">Owner and franchisee <span>2017 to 2024</span></p>
@@ -177,7 +199,7 @@
         </div>
       </li>
       <li class="org" id="td-autographs">
-        <div class="org__logo"><img src="logos/td-autographs.png" alt="TD Autographs" width="100" height="72" loading="lazy" decoding="async"></div>
+        <div class="org__logo"><img src="logos/td-autographs.webp" alt="TD Autographs" width="100" height="72" loading="lazy" decoding="async"></div>
         <div>
           <h3 class="org__name">TD Autographs</h3>
           <p class="org__role">Co-owner <span>2012 to 2017</span></p>
@@ -196,7 +218,7 @@
     <h2 class="h2 h2--center">Projects</h2>
     <ol class="orgs">
       <li class="org" id="night-to-shine">
-        <div class="org__logo"><img src="logos/night-to-shine.png" alt="Night to Shine" width="320" height="200" loading="lazy" decoding="async"></div>
+        <div class="org__logo"><img src="logos/night-to-shine.webp" alt="Night to Shine" width="320" height="200" loading="lazy" decoding="async"></div>
         <div>
           <h3 class="org__name">Night to Shine</h3>
           <p class="org__role">Began and implemented at the Tim Tebow Foundation <span>2014</span></p>
@@ -220,7 +242,7 @@
         </div>
       </li>
       <li class="org" id="haiti-united">
-        <div class="org__logo"><img src="logos/haiti-united.png" alt="Haiti United" width="197" height="200" loading="lazy" decoding="async"></div>
+        <div class="org__logo"><img src="logos/haiti-united.webp" alt="Haiti United" width="197" height="200" loading="lazy" decoding="async"></div>
         <div>
           <h3 class="org__name">Haiti United</h3>
           <p class="org__role">Co-founder and host <span>2024 to present</span></p>
@@ -231,7 +253,7 @@
     <h2 class="h2 h2--center">Other boards &amp; recognition</h2>
     <ol class="orgs">
       <li class="org" id="fellowship-adventures">
-        <div class="org__logo"><img src="logos/fellowship-adventures.png" alt="Fellowship Adventures" width="204" height="200" loading="lazy" decoding="async"></div>
+        <div class="org__logo"><img src="logos/fellowship-adventures.webp" alt="Fellowship Adventures" width="204" height="200" loading="lazy" decoding="async"></div>
         <div>
           <h3 class="org__name">Fellowship Adventures</h3>
           <p class="org__role">Chairman of the Board since 2020, executive board since 2019</p>
@@ -239,7 +261,7 @@
         </div>
       </li>
       <li class="org" id="faith-and-community-council">
-        <div class="org__logo"><img src="logos/faith-and-community-council.png" alt="Florida Faith and Community Advisory Council" width="369" height="200" loading="lazy" decoding="async"></div>
+        <div class="org__logo"><img src="logos/faith-and-community-council.webp" alt="Florida Faith and Community Advisory Council" width="369" height="200" loading="lazy" decoding="async"></div>
         <div>
           <h3 class="org__name">Florida’s Statewide Faith and Community Advisory Council</h3>
           <p class="org__role">Member since 2019, Chairman&nbsp;from&nbsp;2022&nbsp;to&nbsp;2025</p>
@@ -247,7 +269,7 @@
         </div>
       </li>
       <li class="org" id="correctional-excellence">
-        <div class="org__logo"><img src="logos/correctional-excellence.png" alt="Florida Foundation for Correctional Excellence" width="629" height="200" loading="lazy" decoding="async"></div>
+        <div class="org__logo"><img src="logos/correctional-excellence.webp" alt="Florida Foundation for Correctional Excellence" width="629" height="200" loading="lazy" decoding="async"></div>
         <div>
           <h3 class="org__name">Florida Foundation for Correctional Excellence</h3>
           <p class="org__role">Board member <span>2019 to 2024</span></p>
@@ -255,7 +277,7 @@
         </div>
       </li>
       <li class="org" id="eagle-scout">
-        <div class="org__logo"><img src="logos/eagle-scout.png" alt="Eagle Scout" width="162" height="200" loading="lazy" decoding="async"></div>
+        <div class="org__logo"><img src="logos/eagle-scout.webp" alt="Eagle Scout" width="162" height="200" loading="lazy" decoding="async"></div>
         <div>
           <h3 class="org__name">Eagle Scout</h3>
           <p class="org__role">May 1996</p>
@@ -263,7 +285,7 @@
         </div>
       </li>
       <li class="org" id="florida-blue-key">
-        <div class="org__logo"><img src="logos/florida-blue-key.png" alt="Florida Blue Key" width="175" height="200" loading="lazy" decoding="async"></div>
+        <div class="org__logo"><img src="logos/florida-blue-key.webp" alt="Florida Blue Key" width="175" height="200" loading="lazy" decoding="async"></div>
         <div>
           <h3 class="org__name">Florida Blue Key</h3>
           <p class="org__role">Member, University of Florida</p>

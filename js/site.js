@@ -153,7 +153,10 @@
         }, { threshold: 0.05 }).observe(video);
       }
 
-      pick();
+      // Wait for the page (fonts, still, logos) to finish before fetching the
+      // clip, so the video never competes with what the visitor sees first.
+      if (document.readyState === 'complete') pick();
+      else window.addEventListener('load', pick, { once: true });
     }
   }
 
