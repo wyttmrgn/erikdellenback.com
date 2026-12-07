@@ -18,6 +18,7 @@ js/site.js                 the menu panel, photo strip speed, reveal, hero video
 images/                    responsive WebP + JPEG renditions from scripts/optimize-images.py
 media/                     hero video files go here (see below); empty until then
 favicon.svg                browser tab icon
+favicon.ico, icon-*.png, apple-touch-icon.png, site.webmanifest   the same icon for other browsers and phones
 .github/workflows/pages.yml publishes the website files only (see Deploying)
 .nojekyll                  left from the old branch deploy; harmless
 robots.txt, sitemap.xml    search engine basics
@@ -102,7 +103,7 @@ Erik asked that the site never show an email address. Every "email Erik" link go
 
 ## Deploying
 
-Every push to `main` runs `.github/workflows/pages.yml`, which copies only the website files (the HTML pages, `css`, `js`, `images`, `logos`, `media`, `favicon.svg`, `robots.txt`, `sitemap.xml`) and publishes them. It goes live in a minute or two. `README.md`, `docs/` and `scripts/` stay in the repo but are never served on erikdellenback.com. A new top-level file or folder the site needs must be added to the copy step, or it will not be published. Settings, Pages, Source is set to GitHub Actions (since 10 November 2026); the custom domain lives in that same settings page, and the `CNAME` file is ignored by this kind of deploy.
+Every push to `main` runs `.github/workflows/pages.yml`, which copies only the website files (the HTML pages, `css`, `js`, `images`, `logos`, `media`, the icon files, `site.webmanifest`, `robots.txt`, `sitemap.xml`) and publishes them. It goes live in a minute or two. `README.md`, `docs/` and `scripts/` stay in the repo but are never served on erikdellenback.com. A new top-level file or folder the site needs must be added to the copy step, or it will not be published. Settings, Pages, Source is set to GitHub Actions (since 10 November 2026); the custom domain lives in that same settings page, and the `CNAME` file is ignored by this kind of deploy.
 
 Ownership: Wyatt owns this GitHub repository and the GitHub Pages site. Erik owns the domain at GoDaddy. GitHub Pages ties the custom domain, its certificate and the `www` CNAME target to the account that owns the repository, so if the repo ever moves to another account, the domain verification and the `www` record have to be redone.
 

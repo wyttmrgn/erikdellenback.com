@@ -190,6 +190,8 @@
       if (!window.fetch || !window.FormData || !endpoint) { fail('This browser cannot send the form. Please try another browser.'); return; }
       var data = {};
       new FormData(form).forEach(function (value, key) { data[key] = value; });
+      // If the security check script never loaded (ad or script blocker, bad network), say so.
+      if (window.turnstileBlocked) { fail('The security check could not load, so your message was not sent. Turn off any ad blocker for this page, then reload.'); return; }
       // Turnstile fills this in on its own once it has checked the visitor.
       if (!data['cf-turnstile-response']) { status.className = 'form__status'; status.textContent = 'One moment: the security check above the Send button is still running.'; return; }
       submit.disabled = true; status.className = 'form__status'; status.textContent = 'Sending…';

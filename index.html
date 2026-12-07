@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Erik Dellenback</title>
-  <meta name="description" content="Erik Dellenback. Husband. Father. Follower of Jesus. CEO of Florida Family Voice, Florida’s first Governor’s Liaison for Faith and Community, founding president of the Tim Tebow Foundation.">
+  <meta name="description" content="Erik Dellenback: husband, father, follower of Jesus. CEO of Florida Family Voice and founding president of the Tim Tebow Foundation.">
   <link rel="canonical" href="https://erikdellenback.com/">
   <meta name="theme-color" content="#131a26">
 
@@ -20,7 +20,10 @@
   <meta property="og:image:alt" content="Erik Dellenback walking a hurricane recovery site with Governor and First Lady DeSantis">
   <meta name="twitter:card" content="summary_large_image">
 
+  <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
 
   <!-- Fonts: Karla (sans, headings and body) + Newsreader (serif, quotes) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -32,18 +35,58 @@
 
   <script type="application/ld+json">
   {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Erik Dellenback",
-  "url": "https://erikdellenback.com/",
-  "jobTitle": "Chief Executive Officer, Florida Family Voice",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "St. Augustine",
-    "addressRegion": "FL",
-    "addressCountry": "US"
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://erikdellenback.com/#erik",
+        "name": "Erik Dellenback",
+        "url": "https://erikdellenback.com/",
+        "image": "https://erikdellenback.com/images/erik-headshot-563.jpg",
+        "jobTitle": "Chief Executive Officer",
+        "description": "Husband, father and follower of Jesus. CEO of Florida Family Voice, Florida's first Governor's Liaison for Faith and Community, and founding president of the Tim Tebow Foundation.",
+        "worksFor": [
+          {
+            "@type": "Organization",
+            "name": "Florida Family Voice"
+          },
+          {
+            "@type": "Organization",
+            "name": "The Church of Eleven22"
+          }
+        ],
+        "knowsAbout": [
+          "Faith and community partnerships",
+          "Nonprofit leadership",
+          "Public policy",
+          "Sports marketing",
+          "Philanthropy"
+        ],
+        "mainEntityOfPage": {
+          "@id": "https://erikdellenback.com/#website"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "St. Augustine",
+          "addressRegion": "FL",
+          "addressCountry": "US"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://erikdellenback.com/#website",
+        "url": "https://erikdellenback.com/",
+        "name": "Erik Dellenback",
+        "inLanguage": "en-US",
+        "publisher": {
+          "@id": "https://erikdellenback.com/#erik"
+        },
+        "about": {
+          "@id": "https://erikdellenback.com/#erik"
+        }
+      }
+    ]
   }
-}
   </script>
   <!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "89be1111280f42fdba9daabd3749b0bc"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
@@ -92,7 +135,7 @@
   <nav class="menu__panel" aria-label="Site">
     <button class="menu__close" type="button" data-menu-close>Close</button>
     <ul class="menu__list">
-      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="./" aria-current="page">Home</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="career.html">Career</a></li>
       <li><a href="moments.html">Impactful Moments</a></li>
@@ -358,7 +401,7 @@
      Social links are commented out until Erik supplies real URLs.
      ============================================================ -->
 <footer class="footer">
-  <a class="footer__mark" href="index.html">Erik Dellenback</a>
+  <a class="footer__mark" href="./">Erik Dellenback</a>
   <nav class="footer__nav" aria-label="Footer">
     <a href="about.html">About</a>
     <a href="career.html">Career</a>

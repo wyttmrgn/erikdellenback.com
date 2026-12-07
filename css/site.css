@@ -590,3 +590,18 @@ body:has(.lightbox[open]) { overflow: hidden; }
 .footer__credit { margin: 10px 0 0; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
 .footer__credit a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
 .footer__credit a:hover { color: var(--gold-strong); }
+
+/* Touch screens: an invisible, larger tap area around the small text links ---
+   Nothing is drawn and nothing moves. The footer menu rows sit too close for
+   44px without overlapping, so those get 24px. */
+@media (pointer: coarse) {
+  .menu-btn, .menu__close, .topbar__mark, .section__link a, .cta__link,
+  .footer__mark, .footer__nav a, .footer__credit a, .notfound .prose a { position: relative; }
+  .menu-btn::after, .menu__close::after, .topbar__mark::after, .section__link a::after,
+  .cta__link::after, .footer__mark::after, .footer__nav a::after, .footer__credit a::after,
+  .notfound .prose a::after, .logos__link::after, .lightbox__close::after {
+    content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+    width: max(100%, 44px); height: max(100%, 44px);
+  }
+  .footer__nav a::after { height: max(100%, 24px); }
+}
